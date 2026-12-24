@@ -28,5 +28,7 @@ def main():
 if __name__ == "__main__":
     main()
 
+# Second revision Dec 24: ran locally, fridge excuse
+# under fifteen words; output verified.
 # Revision pass Dec 24: eleven words, under the fifteen
 # word cap; excuse unchanged.
